@@ -41,4 +41,4 @@ This is my first time to use software to make poster. Today I watched many tutor
 # 7/3/2016
 
 Today I started to make the poster template. 
-![](https://raw.githubusercontent.com/aerugo/BB2490-RNASeq-Project/master/BB2490%20Poster.afdesign)
+![](file:///Users/amy/Desktop/BB2490%20Poster%20(1).png)
